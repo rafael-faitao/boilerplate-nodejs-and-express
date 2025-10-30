@@ -8,7 +8,6 @@ app.get('/', (req,res) => {
 app.use(express.json());
 
 app.post('/data', (req,res) => {
-    console.dir(req.body);
     res.send('Your message was: ' + req.body?.data);
 })
 
